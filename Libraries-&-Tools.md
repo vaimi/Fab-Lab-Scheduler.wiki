@@ -1,1 +1,1 @@
-Lorem ipsum
+**Reservation calendar**: Modified jQuery.Gantt 80e276710ba0025d4d587426a4fd75e7e6cab13e http://taitems.github.io/jQuery.Gantt/ 
