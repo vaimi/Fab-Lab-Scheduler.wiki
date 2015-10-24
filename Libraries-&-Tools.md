@@ -7,7 +7,3 @@ URL: http://taitems.github.io/jQuery.Gantt/
 FullCalendar  
 Version: v2.4.0  
 URL: http://fullcalendar.io/ 
-
-### Test library:
-codeigniter-phpunit
-URL: https://github.com/fmalk/codeigniter-phpunit   
