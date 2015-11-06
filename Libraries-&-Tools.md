@@ -1,15 +1,15 @@
-### **PHP framework**
-CodeIgniter
-Version:  
+### **PHP framework**  
+CodeIgniter  
+Version:   
 URL:  
 
 ### **CSS framework**
-Bootstrap
+Bootstrap  
 Version:  
 URL:  
 
 ### **Animations**
-Animate.css
+Animate.css  
 Version:  
 URL:  
 
@@ -19,14 +19,14 @@ Version: v3.1.3
 URL: https://github.com/mouse0270/bootstrap-growl  
 
 ### **User levels**
-bootstrap-rating
+bootstrap-rating  
 Version:  
 URL:  
 
 ### **Admin timetable**  
 FullCalendar  
 Version: v2.4.0  
-URL: http://fullcalendar.io/ 
+URL: http://fullcalendar.io/  
 
 ### **Reservation calendar**
 FullCalendar Scheduler  
