@@ -37,3 +37,7 @@ URL: http://fullcalendar.io/scheduler/
 CI PHPUnit Test  
 Version: v0.8.2  
 URL: http://kenjis.github.io/ci-phpunit-test/
+
+### **ToolBar for reservation**
+Version: 
+URL: http://qtip2.com/
