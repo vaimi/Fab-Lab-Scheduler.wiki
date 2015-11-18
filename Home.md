@@ -6,3 +6,6 @@ levels:
 3 - supervisor is usually available
 4 - can supervise
 5 - can learn
+
+general settings:
+weekly quota amount.
