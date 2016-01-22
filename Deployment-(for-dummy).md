@@ -12,7 +12,6 @@ There are several choices to install PHP and MySQL in software packages such as 
 - **Step 1**: go to https://www.apachefriends.org/download.html and download the lastest Xampp version. The downloaded file should have name like this: xampp-linux-*-installer.run
 - **Step 2**: upload the file to CentOS server
 - **Step 3**: use Putty to login to server
-============================Insert Putty login====================
 - **Step 4**: run the following commands (replace * to fit your downloaded file)
 
 > chmod 755 xampp-linux-*-installer.run
