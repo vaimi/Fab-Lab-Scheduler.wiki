@@ -11,7 +11,9 @@ For convenience reason, assume that our server's hostname is **fablab.oulu.fi**
 There are several choices to install PHP and MySQL in software packages such as Xampp, WampServer, EasyPHP... In this example, we use Xampp on CentOS. Instruction on how to install Xampp on different OSes can be found [here](https://www.apachefriends.org/faq_linux.html).
 - **Step 1**: go to https://www.apachefriends.org/download.html and download the lastest Xampp version. The downloaded file should have name like this: xampp-linux-*-installer.run
 - **Step 2**: upload the file to CentOS server
+
 - **Step 3**: use Putty to login to server
+![Login to server using putty](https://raw.githubusercontent.com/vaimi/Fab-Lab-Scheduler/master/wiki/putty_login.png)
 - **Step 4**: run the following commands (replace * to fit your downloaded file)
 
 > chmod 755 xampp-linux-*-installer.run
@@ -28,7 +30,6 @@ There are several choices to install PHP and MySQL in software packages such as 
 - **Step 3**: run your local web browser and go to http://fablab.oulu.fi/phpmyadmin/, login with account "root", password blank
 - **Step 4**: Click "Import" button at the top menu **(1)**, click file button **(2)**, choose _Fab-Lab-Scheduler/sql schema/dump.sql_ (with Fab-Lab-Scheduler is the content of the zip file), go to the bottom of the page and click "Go" **(3)**
 ![Import database](https://raw.githubusercontent.com/vaimi/Fab-Lab-Scheduler/master/wiki/import_database.png)
-![Login to server using putty](https://raw.githubusercontent.com/vaimi/Fab-Lab-Scheduler/master/wiki/putty_login.png)
 
 ## 3. Config the website's information
 - **Fab-Lab-Scheduler/application/config/config.php**. You should set at least your base url.
