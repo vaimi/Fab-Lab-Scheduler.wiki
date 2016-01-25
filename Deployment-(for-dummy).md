@@ -29,6 +29,7 @@ There are several choices to install PHP and MySQL in software packages such as 
 - **Step 2**: upload the content of the zip file to **/opt/lampp/htdocs/fablab**
 - **Step 3**: run your local web browser and go to http://fablab.oulu.fi/phpmyadmin/, login with account "root", password blank
 - **Step 4**: Click "Import" button at the top menu **(1)**, click file button **(2)**, choose _Fab-Lab-Scheduler/sql schema/dump.sql_ (with Fab-Lab-Scheduler is the content of the zip file), go to the bottom of the page and click "Go" **(3)**
+
 ![Import database](https://raw.githubusercontent.com/vaimi/Fab-Lab-Scheduler/master/wiki/import_database.png)
 
 ## 3. Config the website's information
@@ -45,6 +46,7 @@ If everything goes fine, you should be able to login with default admin (email: 
 There are many ways to edit content of a file after uploaded to server. One way is to download the file, make the change, and then upload it again. In this instruction, we introduce a service that allow edit files on-the-fly after uploaded to server. The service is https://codeanywhere.com. _Note: the service will remember the server and login credential information, use it at your own risk._
 - **Step 1**: Create a free account from https://codeanywhere.com
 - **Step 2**: In upper menu, click "File" **(1)**, hover your mouse at "New Connection" **(2)** then click "SSH Server" (3)
+
 ![Config server using codeanywhere](https://raw.githubusercontent.com/vaimi/Fab-Lab-Scheduler/master/wiki/codeanywhere_create_server.png)
 - **Step 3**: A new window appear, input the server's credential information. Insert the server's information here. _Note: insert "/opt/lampp/htdocs/fablab" at "Initial Dir" textbox_.
 - **Step 4**: the server name should appear at the left menu of the website. Now you can make the changes to files just like a local text editor.
