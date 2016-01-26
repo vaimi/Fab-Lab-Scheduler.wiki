@@ -16,4 +16,4 @@ Users can have five different levels (three normal user, two supervisor):
 4. Low skilled supervisor. Can supervise the machine but cannot teach how to use it.
 5. High skilled supervisor. Can supervise and teach to use the machine.
 
-Levels can be assigned machine vise. The change of levels is done manually on user management page.
+Levels can be assigned machine vise. The change of levels is done manually on user management page. These levels are shown as stars.
