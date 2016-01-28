@@ -33,7 +33,7 @@ There are several choices to install PHP and MySQL in software packages such as 
 ![Import database](https://raw.githubusercontent.com/vaimi/Fab-Lab-Scheduler/master/wiki/import_database.png)
 
 ## 3. Config the website's information
-- **Fab-Lab-Scheduler/application/config/config.php**. You should set at least your base url.
+- **Fab-Lab-Scheduler/application/config/config.php**. You should set at least your base url. To enable secure communication, don't forget to use HTTPS base url (e.g. https://example.com). 
 - **Fab-Lab-Scheduler/application/config/databese.php**. Set up your database credentials/settings.
 - **Fab-Lab-Scheduler/application/config/email.php**. Set up your email credentials/settings.
 - **Fab-Lab-Scheduler/index.php**. You might want to change to production environment.
