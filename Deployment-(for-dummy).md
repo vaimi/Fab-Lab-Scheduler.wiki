@@ -10,7 +10,7 @@ For convenience reason, assume that our server's hostname is **fablab.oulu.fi**
 
 There are several choices to install PHP and MySQL in software packages such as Xampp, WampServer, EasyPHP... In this example, we use Xampp on CentOS. Instruction on how to install Xampp on different OSes can be found [here](https://www.apachefriends.org/faq_linux.html).
 - **Step 1**: go to https://www.apachefriends.org/download.html and download the lastest Xampp version. The downloaded file should have name like this: xampp-linux-*-installer.run
-- **Step 2**: upload the file to CentOS server
+- **Step 2**: upload the file to your server
 
 - **Step 3**: use Putty to login to server
 ![Login to server using putty](https://raw.githubusercontent.com/vaimi/Fab-Lab-Scheduler/master/wiki/putty_login.png)
